@@ -8,7 +8,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Lora:ital,wght@1,400&family=Parisienne&display=swap" rel="stylesheet">
     <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💌</text></svg>">
 
-    <title>Un Mensaje Especial para Ti</title>
+    <title>TE AMO KARI</title>
 
     <style>
         :root {
@@ -283,7 +283,7 @@
         <h1>Un Pequeño Detalle Mi Amor</h1>
 
         <div class="contenedor">
-            <div class="envoltura-sobre">
+            <div class="envoltura-sobre" onclick="abrirCarta()">
                 <div class="sobre"></div>
                 <div class="solapa solapa-superior"></div>
                 <div class="solapa solapa-derecha"></div>
@@ -348,6 +348,11 @@
                 loader.addEventListener('transitionend', initializeLetter, { once: true });
             }
         });
+
+        function abrirCarta() {
+  document.querySelector(".carta").classList.add("abierta");
+  document.getElementById("sound").play(); // 👉 aquí suena la música
+}
 
         function initializeLetter() {
             const envoltura = document.querySelector(".envoltura-sobre");
